@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 92,
+  "updates": 93,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -71,6 +71,12 @@
     "assets/crm-delete-one-exchange.phone.zh-TW.webp",
     "assets/crm-delete-one-exchange.webp",
     "assets/crm-delete-one-exchange.zh-TW.webp",
+    "assets/crm-documents-in-shared-conversations.en.webp",
+    "assets/crm-documents-in-shared-conversations.phone.en.webp",
+    "assets/crm-documents-in-shared-conversations.phone.webp",
+    "assets/crm-documents-in-shared-conversations.phone.zh-TW.webp",
+    "assets/crm-documents-in-shared-conversations.webp",
+    "assets/crm-documents-in-shared-conversations.zh-TW.webp",
     "assets/crm-edit-your-question.en.webp",
     "assets/crm-edit-your-question.phone.en.webp",
     "assets/crm-edit-your-question.phone.webp",
@@ -650,6 +656,9 @@
     "releases/crm-2026-11-24-mars-on-android.zh-HK.md",
     "releases/crm-2026-11-27-model-choice-follows-you.md",
     "releases/crm-2026-11-27-model-choice-follows-you.zh-CN.md",
-    "releases/crm-2026-11-27-model-choice-follows-you.zh-HK.md"
+    "releases/crm-2026-11-27-model-choice-follows-you.zh-HK.md",
+    "releases/crm-2026-11-29-documents-in-shared-conversations.md",
+    "releases/crm-2026-11-29-documents-in-shared-conversations.zh-CN.md",
+    "releases/crm-2026-11-29-documents-in-shared-conversations.zh-HK.md"
   ]
 }

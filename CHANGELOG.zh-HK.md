@@ -7,6 +7,16 @@
 
 ## 預覽版更新
 
+### [對話分享出去，文件也能打開](releases/crm-2026-11-29-documents-in-shared-conversations.zh-HK.md)
+
+**預覽** · 2026-11-29 · `0.1.1.14656`
+
+分享出去的對話裏，文件卡片、圖片和文檔預覽，對方不用登錄就能打開。
+
+![對話分享出去，文件也能打開](assets/crm-documents-in-shared-conversations.zh-TW.webp)
+
+*示意圖，使用虛構演示資料。*
+
 ### [換台設備，還是你選的那檔模型](releases/crm-2026-11-27-model-choice-follows-you.zh-HK.md)
 
 **預覽** · 2026-11-27 · `0.1.1.14538`

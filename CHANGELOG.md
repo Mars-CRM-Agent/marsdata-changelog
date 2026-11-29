@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Share a conversation, documents and all](releases/crm-2026-11-29-documents-in-shared-conversations.md)
+
+**Preview** · 2026-11-29 · `0.1.1.14656`
+
+People you share a conversation with can now open its file cards, images and document previews, without signing in.
+
+![Share a conversation, documents and all](assets/crm-documents-in-shared-conversations.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Pick your model once, use it anywhere](releases/crm-2026-11-27-model-choice-follows-you.md)
 
 **Preview** · 2026-11-27 · `0.1.1.14538`

@@ -7,10 +7,11 @@
 
 ## Preview updates
 
-![Pick your model once, use it anywhere](assets/crm-model-choice-follows-you.en.webp)
+![Share a conversation, documents and all](assets/crm-documents-in-shared-conversations.en.webp)
 
 *Illustration using fictional demo data.*
 
+- **2026-11-29** · [Share a conversation, documents and all](releases/crm-2026-11-29-documents-in-shared-conversations.md) · Preview · `0.1.1.14656`
 - **2026-11-27** · [Pick your model once, use it anywhere](releases/crm-2026-11-27-model-choice-follows-you.md) · Preview · `0.1.1.14538`
 - **2026-11-24** · [Mars on Android, from our website](releases/crm-2026-11-24-mars-on-android.md) · Preview · `0.1.1.14020`
 - **2026-11-20** · [New here? A daily check-in pays you](releases/crm-2026-11-20-newcomer-check-in-rewards.md) · Preview · `0.1.1.13579`
