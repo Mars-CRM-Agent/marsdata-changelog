@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 93,
+  "updates": 94,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -363,6 +363,12 @@
     "assets/crm-usage-records.en.webp",
     "assets/crm-usage-records.webp",
     "assets/crm-usage-records.zh-TW.webp",
+    "assets/crm-vet-creators-by-their-audience.en.webp",
+    "assets/crm-vet-creators-by-their-audience.phone.en.webp",
+    "assets/crm-vet-creators-by-their-audience.phone.webp",
+    "assets/crm-vet-creators-by-their-audience.phone.zh-TW.webp",
+    "assets/crm-vet-creators-by-their-audience.webp",
+    "assets/crm-vet-creators-by-their-audience.zh-TW.webp",
     "assets/crm-week-start-and-date-format.en.webp",
     "assets/crm-week-start-and-date-format.webp",
     "assets/crm-week-start-and-date-format.zh-TW.webp",
@@ -659,6 +665,9 @@
     "releases/crm-2026-11-27-model-choice-follows-you.zh-HK.md",
     "releases/crm-2026-11-29-documents-in-shared-conversations.md",
     "releases/crm-2026-11-29-documents-in-shared-conversations.zh-CN.md",
-    "releases/crm-2026-11-29-documents-in-shared-conversations.zh-HK.md"
+    "releases/crm-2026-11-29-documents-in-shared-conversations.zh-HK.md",
+    "releases/crm-2026-11-30-vet-creators-by-their-audience.md",
+    "releases/crm-2026-11-30-vet-creators-by-their-audience.zh-CN.md",
+    "releases/crm-2026-11-30-vet-creators-by-their-audience.zh-HK.md"
   ]
 }

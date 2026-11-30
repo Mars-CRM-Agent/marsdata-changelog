@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Vet a creator by who actually watches](releases/crm-2026-11-30-vet-creators-by-their-audience.md)
+
+**Preview** · 2026-11-30 · `0.1.1.15011`
+
+Ask Mars to check a Douyin creator and it reads their bio, shop, Xingtu fan portrait and real comments; for a YouTube creator it finds the public business email.
+
+![Vet a creator by who actually watches](assets/crm-vet-creators-by-their-audience.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Share a conversation, documents and all](releases/crm-2026-11-29-documents-in-shared-conversations.md)
 
 **Preview** · 2026-11-29 · `0.1.1.14656`

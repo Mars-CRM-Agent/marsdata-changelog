@@ -7,6 +7,16 @@
 
 ## 预览版更新
 
+### [投达人之前，先看清粉丝是谁](releases/crm-2026-11-30-vet-creators-by-their-audience.zh-CN.md)
+
+**预览** · 2026-11-30 · `0.1.1.15011`
+
+让 Mars 评估一位抖音达人，它会读主页简介和橱窗、星图粉丝画像和最新评论；YouTube 创作者还能查到公开的商务邮箱。
+
+![投达人之前，先看清粉丝是谁](assets/crm-vet-creators-by-their-audience.webp)
+
+*示意图，使用虚构演示数据。*
+
 ### [对话分享出去，文件也能打开](releases/crm-2026-11-29-documents-in-shared-conversations.zh-CN.md)
 
 **预览** · 2026-11-29 · `0.1.1.14656`

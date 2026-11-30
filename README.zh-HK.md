@@ -7,10 +7,11 @@
 
 ## 預覽版更新
 
-![對話分享出去，文件也能打開](assets/crm-documents-in-shared-conversations.zh-TW.webp)
+![投達人之前，先看清粉絲是誰](assets/crm-vet-creators-by-their-audience.zh-TW.webp)
 
 *示意圖，使用虛構演示資料。*
 
+- **2026-11-30** · [投達人之前，先看清粉絲是誰](releases/crm-2026-11-30-vet-creators-by-their-audience.zh-HK.md) · 預覽 · `0.1.1.15011`
 - **2026-11-29** · [對話分享出去，文件也能打開](releases/crm-2026-11-29-documents-in-shared-conversations.zh-HK.md) · 預覽 · `0.1.1.14656`
 - **2026-11-27** · [換台設備，還是你選的那檔模型](releases/crm-2026-11-27-model-choice-follows-you.zh-HK.md) · 預覽 · `0.1.1.14538`
 - **2026-11-24** · [安卓手機也能用 Mars，官網直接下載](releases/crm-2026-11-24-mars-on-android.zh-HK.md) · 預覽 · `0.1.1.14020`
