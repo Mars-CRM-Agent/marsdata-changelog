@@ -7,10 +7,11 @@
 
 ## 预览版更新
 
-![投达人之前，先看清粉丝是谁](assets/crm-vet-creators-by-their-audience.webp)
+![一次找齐一批达人，合作过的不再冒出来](assets/crm-shortlist-douyin-creators-in-bulk.webp)
 
 *示意图，使用虚构演示数据。*
 
+- **2026-12-02** · [一次找齐一批达人，合作过的不再冒出来](releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.zh-CN.md) · 预览 · `0.1.1.15467`
 - **2026-11-30** · [投达人之前，先看清粉丝是谁](releases/crm-2026-11-30-vet-creators-by-their-audience.zh-CN.md) · 预览 · `0.1.1.15011`
 - **2026-11-29** · [对话分享出去，文件也能打开](releases/crm-2026-11-29-documents-in-shared-conversations.zh-CN.md) · 预览 · `0.1.1.14656`
 - **2026-11-27** · [换台设备，还是你选的那档模型](releases/crm-2026-11-27-model-choice-follows-you.zh-CN.md) · 预览 · `0.1.1.14538`

@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [A creator shortlist with no repeats](releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.md)
+
+**Preview** · 2026-12-02 · `0.1.1.15467`
+
+Ask Mars for a list of Douyin creators: it pages past the first results, finds accounts like your examples, checks every row against your criteria and skips anyone already in your files.
+
+![A creator shortlist with no repeats](assets/crm-shortlist-douyin-creators-in-bulk.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Vet a creator by who actually watches](releases/crm-2026-11-30-vet-creators-by-their-audience.md)
 
 **Preview** · 2026-11-30 · `0.1.1.15011`

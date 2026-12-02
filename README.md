@@ -7,10 +7,11 @@
 
 ## Preview updates
 
-![Vet a creator by who actually watches](assets/crm-vet-creators-by-their-audience.en.webp)
+![A creator shortlist with no repeats](assets/crm-shortlist-douyin-creators-in-bulk.en.webp)
 
 *Illustration using fictional demo data.*
 
+- **2026-12-02** · [A creator shortlist with no repeats](releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.md) · Preview · `0.1.1.15467`
 - **2026-11-30** · [Vet a creator by who actually watches](releases/crm-2026-11-30-vet-creators-by-their-audience.md) · Preview · `0.1.1.15011`
 - **2026-11-29** · [Share a conversation, documents and all](releases/crm-2026-11-29-documents-in-shared-conversations.md) · Preview · `0.1.1.14656`
 - **2026-11-27** · [Pick your model once, use it anywhere](releases/crm-2026-11-27-model-choice-follows-you.md) · Preview · `0.1.1.14538`

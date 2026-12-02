@@ -7,6 +7,16 @@
 
 ## 預覽版更新
 
+### [一次找齊一批達人，合作過的不再冒出來](releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.zh-HK.md)
+
+**預覽** · 2026-12-02 · `0.1.1.15467`
+
+讓 Mars 列一份抖音達人名單：它會往後翻頁、按你給的樣板找相似賬號，逐行核對你的條件，你文件裏已有的達人不再出現。
+
+![一次找齊一批達人，合作過的不再冒出來](assets/crm-shortlist-douyin-creators-in-bulk.zh-TW.webp)
+
+*示意圖，使用虛構演示資料。*
+
 ### [投達人之前，先看清粉絲是誰](releases/crm-2026-11-30-vet-creators-by-their-audience.zh-HK.md)
 
 **預覽** · 2026-11-30 · `0.1.1.15011`
