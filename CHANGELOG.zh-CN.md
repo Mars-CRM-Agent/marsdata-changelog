@@ -7,6 +7,16 @@
 
 ## 预览版更新
 
+### [会议录音发进来，点一下就归进客户档案](releases/crm-2026-12-03-client-timeline-filing.zh-CN.md)
+
+**预览** · 2026-12-03 · `0.1.1.15631`
+
+把会议录音发给 Mars 整理，它会问这是和哪位客户开的会；点一下就存进对方档案，会议卡片上能直接打开录音和纪要。
+
+![会议录音发进来，点一下就归进客户档案](assets/crm-client-timeline-filing.webp)
+
+*示意图，使用虚构演示数据。*
+
 ### [一次找齐一批达人，合作过的不再冒出来](releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.zh-CN.md)
 
 **预览** · 2026-12-02 · `0.1.1.15467`

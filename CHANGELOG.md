@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Met a client? It's already on file](releases/crm-2026-12-03-client-timeline-filing.md)
+
+**Preview** · 2026-12-03 · `0.1.1.15631`
+
+Send Mars a meeting recording and it asks which client the meeting was with; one tap files it on their timeline, where the meeting card opens the recording and the minutes.
+
+![Met a client? It's already on file](assets/crm-client-timeline-filing.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [A creator shortlist with no repeats](releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.md)
 
 **Preview** · 2026-12-02 · `0.1.1.15467`

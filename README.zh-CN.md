@@ -7,10 +7,11 @@
 
 ## 预览版更新
 
-![一次找齐一批达人，合作过的不再冒出来](assets/crm-shortlist-douyin-creators-in-bulk.webp)
+![会议录音发进来，点一下就归进客户档案](assets/crm-client-timeline-filing.webp)
 
 *示意图，使用虚构演示数据。*
 
+- **2026-12-03** · [会议录音发进来，点一下就归进客户档案](releases/crm-2026-12-03-client-timeline-filing.zh-CN.md) · 预览 · `0.1.1.15631`
 - **2026-12-02** · [一次找齐一批达人，合作过的不再冒出来](releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.zh-CN.md) · 预览 · `0.1.1.15467`
 - **2026-11-30** · [投达人之前，先看清粉丝是谁](releases/crm-2026-11-30-vet-creators-by-their-audience.zh-CN.md) · 预览 · `0.1.1.15011`
 - **2026-11-29** · [对话分享出去，文件也能打开](releases/crm-2026-11-29-documents-in-shared-conversations.zh-CN.md) · 预览 · `0.1.1.14656`

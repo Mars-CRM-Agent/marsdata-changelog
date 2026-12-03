@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 95,
+  "updates": 96,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -41,6 +41,12 @@
     "assets/crm-clearer-information-groups.en.webp",
     "assets/crm-clearer-information-groups.webp",
     "assets/crm-clearer-information-groups.zh-TW.webp",
+    "assets/crm-client-timeline-filing.en.webp",
+    "assets/crm-client-timeline-filing.phone.en.webp",
+    "assets/crm-client-timeline-filing.phone.webp",
+    "assets/crm-client-timeline-filing.phone.zh-TW.webp",
+    "assets/crm-client-timeline-filing.webp",
+    "assets/crm-client-timeline-filing.zh-TW.webp",
     "assets/crm-confirm-before-saving-from-the-web.en.webp",
     "assets/crm-confirm-before-saving-from-the-web.phone.en.webp",
     "assets/crm-confirm-before-saving-from-the-web.phone.webp",
@@ -677,6 +683,9 @@
     "releases/crm-2026-11-30-vet-creators-by-their-audience.zh-HK.md",
     "releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.md",
     "releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.zh-CN.md",
-    "releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.zh-HK.md"
+    "releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.zh-HK.md",
+    "releases/crm-2026-12-03-client-timeline-filing.md",
+    "releases/crm-2026-12-03-client-timeline-filing.zh-CN.md",
+    "releases/crm-2026-12-03-client-timeline-filing.zh-HK.md"
   ]
 }
