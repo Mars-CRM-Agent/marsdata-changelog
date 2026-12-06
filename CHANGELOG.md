@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Say it once, and WeChat gets done](releases/crm-2026-12-06-dot-runs-your-iphone.md)
+
+**Preview** · 2026-12-06 · `0.1.1.15959`
+
+Dot in the MarsDataAI Mac app works WeChat on your iPhone: say what you need, confirm once, and it tags contacts, reads chats or sends a message.
+
+![Say it once, and WeChat gets done](assets/crm-dot-runs-your-iphone.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Met a client? It's already on file](releases/crm-2026-12-03-client-timeline-filing.md)
 
 **Preview** · 2026-12-03 · `0.1.1.15631`

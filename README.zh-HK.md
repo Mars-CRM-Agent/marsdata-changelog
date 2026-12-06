@@ -7,10 +7,11 @@
 
 ## 預覽版更新
 
-![會議錄音發進來，點一下就歸進客户檔案](assets/crm-client-timeline-filing.zh-TW.webp)
+![説一句，手機微信裏的事 Dot 辦好](assets/crm-dot-runs-your-iphone.zh-TW.webp)
 
 *示意圖，使用虛構演示資料。*
 
+- **2026-12-06** · [説一句，手機微信裏的事 Dot 辦好](releases/crm-2026-12-06-dot-runs-your-iphone.zh-HK.md) · 預覽 · `0.1.1.15959`
 - **2026-12-03** · [會議錄音發進來，點一下就歸進客户檔案](releases/crm-2026-12-03-client-timeline-filing.zh-HK.md) · 預覽 · `0.1.1.15631`
 - **2026-12-02** · [一次找齊一批達人，合作過的不再冒出來](releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.zh-HK.md) · 預覽 · `0.1.1.15467`
 - **2026-11-30** · [投達人之前，先看清粉絲是誰](releases/crm-2026-11-30-vet-creators-by-their-audience.zh-HK.md) · 預覽 · `0.1.1.15011`

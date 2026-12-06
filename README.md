@@ -7,10 +7,11 @@
 
 ## Preview updates
 
-![Met a client? It's already on file](assets/crm-client-timeline-filing.en.webp)
+![Say it once, and WeChat gets done](assets/crm-dot-runs-your-iphone.en.webp)
 
 *Illustration using fictional demo data.*
 
+- **2026-12-06** · [Say it once, and WeChat gets done](releases/crm-2026-12-06-dot-runs-your-iphone.md) · Preview · `0.1.1.15959`
 - **2026-12-03** · [Met a client? It's already on file](releases/crm-2026-12-03-client-timeline-filing.md) · Preview · `0.1.1.15631`
 - **2026-12-02** · [A creator shortlist with no repeats](releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.md) · Preview · `0.1.1.15467`
 - **2026-11-30** · [Vet a creator by who actually watches](releases/crm-2026-11-30-vet-creators-by-their-audience.md) · Preview · `0.1.1.15011`

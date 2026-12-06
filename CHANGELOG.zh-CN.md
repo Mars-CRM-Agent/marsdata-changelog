@@ -7,6 +7,16 @@
 
 ## 预览版更新
 
+### [说一句，手机微信里的事 Dot 办好](releases/crm-2026-12-06-dot-runs-your-iphone.zh-CN.md)
+
+**预览** · 2026-12-06 · `0.1.1.15959`
+
+Mac 上的 Dot 替你操作 iPhone 微信：说一句、确认一下，打标签、看聊天、发消息都能办。
+
+![说一句，手机微信里的事 Dot 办好](assets/crm-dot-runs-your-iphone.webp)
+
+*示意图，使用虚构演示数据。*
+
 ### [会议录音发进来，点一下就归进客户档案](releases/crm-2026-12-03-client-timeline-filing.zh-CN.md)
 
 **预览** · 2026-12-03 · `0.1.1.15631`
