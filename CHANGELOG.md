@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Describe a scene, get a short video](releases/crm-2026-12-07-short-videos-from-a-description.md)
+
+**Preview** · 2026-12-07 · `0.1.1.16117`
+
+Describe a scene in a conversation and Mars makes a 3 to 15 second video, saved to your Library ready to play.
+
+![Describe a scene, get a short video](assets/crm-short-videos-from-a-description.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Say it once, and WeChat gets done](releases/crm-2026-12-06-dot-runs-your-iphone.md)
 
 **Preview** · 2026-12-06 · `0.1.1.15959`

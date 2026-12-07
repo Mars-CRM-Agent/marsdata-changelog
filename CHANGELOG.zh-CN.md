@@ -7,6 +7,16 @@
 
 ## 预览版更新
 
+### [说出画面，短视频就做好了](releases/crm-2026-12-07-short-videos-from-a-description.zh-CN.md)
+
+**预览** · 2026-12-07 · `0.1.1.16117`
+
+在对话里描述画面，Mars 直接生成 3 到 15 秒的短视频，存进文件库随时播放。
+
+![说出画面，短视频就做好了](assets/crm-short-videos-from-a-description.webp)
+
+*示意图，使用虚构演示数据。*
+
 ### [说一句，手机微信里的事 Dot 办好](releases/crm-2026-12-06-dot-runs-your-iphone.zh-CN.md)
 
 **预览** · 2026-12-06 · `0.1.1.15959`

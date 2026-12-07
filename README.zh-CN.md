@@ -7,10 +7,11 @@
 
 ## 预览版更新
 
-![说一句，手机微信里的事 Dot 办好](assets/crm-dot-runs-your-iphone.webp)
+![说出画面，短视频就做好了](assets/crm-short-videos-from-a-description.webp)
 
 *示意图，使用虚构演示数据。*
 
+- **2026-12-07** · [说出画面，短视频就做好了](releases/crm-2026-12-07-short-videos-from-a-description.zh-CN.md) · 预览 · `0.1.1.16117`
 - **2026-12-06** · [说一句，手机微信里的事 Dot 办好](releases/crm-2026-12-06-dot-runs-your-iphone.zh-CN.md) · 预览 · `0.1.1.15959`
 - **2026-12-03** · [会议录音发进来，点一下就归进客户档案](releases/crm-2026-12-03-client-timeline-filing.zh-CN.md) · 预览 · `0.1.1.15631`
 - **2026-12-02** · [一次找齐一批达人，合作过的不再冒出来](releases/crm-2026-12-02-shortlist-douyin-creators-in-bulk.zh-CN.md) · 预览 · `0.1.1.15467`

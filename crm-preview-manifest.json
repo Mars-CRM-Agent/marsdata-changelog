@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 97,
+  "updates": 98,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -353,6 +353,12 @@
     "assets/crm-share-links-with-a-password.phone.zh-TW.webp",
     "assets/crm-share-links-with-a-password.webp",
     "assets/crm-share-links-with-a-password.zh-TW.webp",
+    "assets/crm-short-videos-from-a-description.en.webp",
+    "assets/crm-short-videos-from-a-description.phone.en.webp",
+    "assets/crm-short-videos-from-a-description.phone.webp",
+    "assets/crm-short-videos-from-a-description.phone.zh-TW.webp",
+    "assets/crm-short-videos-from-a-description.webp",
+    "assets/crm-short-videos-from-a-description.zh-TW.webp",
     "assets/crm-shortlist-douyin-creators-in-bulk.en.webp",
     "assets/crm-shortlist-douyin-creators-in-bulk.phone.en.webp",
     "assets/crm-shortlist-douyin-creators-in-bulk.phone.webp",
@@ -695,6 +701,9 @@
     "releases/crm-2026-12-03-client-timeline-filing.zh-HK.md",
     "releases/crm-2026-12-06-dot-runs-your-iphone.md",
     "releases/crm-2026-12-06-dot-runs-your-iphone.zh-CN.md",
-    "releases/crm-2026-12-06-dot-runs-your-iphone.zh-HK.md"
+    "releases/crm-2026-12-06-dot-runs-your-iphone.zh-HK.md",
+    "releases/crm-2026-12-07-short-videos-from-a-description.md",
+    "releases/crm-2026-12-07-short-videos-from-a-description.zh-CN.md",
+    "releases/crm-2026-12-07-short-videos-from-a-description.zh-HK.md"
   ]
 }
