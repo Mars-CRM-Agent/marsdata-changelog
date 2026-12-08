@@ -7,6 +7,26 @@
 
 ## 预览版更新
 
+### [直播间在聊什么，Mars 替你听](releases/crm-2026-12-08-douyin-live-room-comments.zh-CN.md)
+
+**预览** · 2026-12-08 · `0.1.1.16330`
+
+把抖音直播间链接发给 Mars，它进去听一会儿，告诉你观众此刻在聊什么、问什么。
+
+![直播间在聊什么，Mars 替你听](assets/crm-douyin-live-room-comments.webp)
+
+*示意图，使用虚构演示数据。*
+
+### [问完就听，不用盯着屏幕](releases/crm-2026-12-08-spoken-replies.zh-CN.md)
+
+**预览** · 2026-12-08 · `0.1.1.16330`
+
+Mars 写好的回答现在直接读给你听，右上角的喇叭一点就静音。
+
+![问完就听，不用盯着屏幕](assets/crm-spoken-replies.webp)
+
+*示意图，使用虚构演示数据。*
+
 ### [说出画面，短视频就做好了](releases/crm-2026-12-07-short-videos-from-a-description.zh-CN.md)
 
 **预览** · 2026-12-07 · `0.1.1.16117`

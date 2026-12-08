@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 98,
+  "updates": 100,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -89,6 +89,12 @@
     "assets/crm-dot-runs-your-iphone.phone.zh-TW.webp",
     "assets/crm-dot-runs-your-iphone.webp",
     "assets/crm-dot-runs-your-iphone.zh-TW.webp",
+    "assets/crm-douyin-live-room-comments.en.webp",
+    "assets/crm-douyin-live-room-comments.phone.en.webp",
+    "assets/crm-douyin-live-room-comments.phone.webp",
+    "assets/crm-douyin-live-room-comments.phone.zh-TW.webp",
+    "assets/crm-douyin-live-room-comments.webp",
+    "assets/crm-douyin-live-room-comments.zh-TW.webp",
     "assets/crm-edit-your-question.en.webp",
     "assets/crm-edit-your-question.phone.en.webp",
     "assets/crm-edit-your-question.phone.webp",
@@ -372,6 +378,12 @@
     "assets/crm-sort-by-value.phone.zh-TW.webp",
     "assets/crm-sort-by-value.webp",
     "assets/crm-sort-by-value.zh-TW.webp",
+    "assets/crm-spoken-replies.en.webp",
+    "assets/crm-spoken-replies.phone.en.webp",
+    "assets/crm-spoken-replies.phone.webp",
+    "assets/crm-spoken-replies.phone.zh-TW.webp",
+    "assets/crm-spoken-replies.webp",
+    "assets/crm-spoken-replies.zh-TW.webp",
     "assets/crm-stop-sharing-and-wider-search.en.webp",
     "assets/crm-stop-sharing-and-wider-search.webp",
     "assets/crm-stop-sharing-and-wider-search.zh-TW.webp",
@@ -704,6 +716,12 @@
     "releases/crm-2026-12-06-dot-runs-your-iphone.zh-HK.md",
     "releases/crm-2026-12-07-short-videos-from-a-description.md",
     "releases/crm-2026-12-07-short-videos-from-a-description.zh-CN.md",
-    "releases/crm-2026-12-07-short-videos-from-a-description.zh-HK.md"
+    "releases/crm-2026-12-07-short-videos-from-a-description.zh-HK.md",
+    "releases/crm-2026-12-08-douyin-live-room-comments.md",
+    "releases/crm-2026-12-08-douyin-live-room-comments.zh-CN.md",
+    "releases/crm-2026-12-08-douyin-live-room-comments.zh-HK.md",
+    "releases/crm-2026-12-08-spoken-replies.md",
+    "releases/crm-2026-12-08-spoken-replies.zh-CN.md",
+    "releases/crm-2026-12-08-spoken-replies.zh-HK.md"
   ]
 }

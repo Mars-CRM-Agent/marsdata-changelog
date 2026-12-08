@@ -7,10 +7,12 @@
 
 ## 預覽版更新
 
-![説出畫面，短視頻就做好了](assets/crm-short-videos-from-a-description.zh-TW.webp)
+![直播間在聊什麼，Mars 替你聽](assets/crm-douyin-live-room-comments.zh-TW.webp)
 
 *示意圖，使用虛構演示資料。*
 
+- **2026-12-08** · [直播間在聊什麼，Mars 替你聽](releases/crm-2026-12-08-douyin-live-room-comments.zh-HK.md) · 預覽 · `0.1.1.16330`
+- **2026-12-08** · [問完就聽，不用盯着屏幕](releases/crm-2026-12-08-spoken-replies.zh-HK.md) · 預覽 · `0.1.1.16330`
 - **2026-12-07** · [説出畫面，短視頻就做好了](releases/crm-2026-12-07-short-videos-from-a-description.zh-HK.md) · 預覽 · `0.1.1.16117`
 - **2026-12-06** · [説一句，手機微信裏的事 Dot 辦好](releases/crm-2026-12-06-dot-runs-your-iphone.zh-HK.md) · 預覽 · `0.1.1.15959`
 - **2026-12-03** · [會議錄音發進來，點一下就歸進客户檔案](releases/crm-2026-12-03-client-timeline-filing.zh-HK.md) · 預覽 · `0.1.1.15631`

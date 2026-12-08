@@ -7,6 +7,26 @@
 
 ## Preview updates
 
+### [Hear a Douyin stream's chat in a minute](releases/crm-2026-12-08-douyin-live-room-comments.md)
+
+**Preview** · 2026-12-08 · `0.1.1.16330`
+
+Send Mars a Douyin live room link and it listens in, then tells you what viewers are saying and asking right now.
+
+![Hear a Douyin stream's chat in a minute](assets/crm-douyin-live-room-comments.en.webp)
+
+*Illustration using fictional demo data.*
+
+### [Hands busy? Mars reads it to you](releases/crm-2026-12-08-spoken-replies.md)
+
+**Preview** · 2026-12-08 · `0.1.1.16330`
+
+Mars now reads each new answer aloud when it is ready; one tap on the speaker at the top mutes it.
+
+![Hands busy? Mars reads it to you](assets/crm-spoken-replies.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Describe a scene, get a short video](releases/crm-2026-12-07-short-videos-from-a-description.md)
 
 **Preview** · 2026-12-07 · `0.1.1.16117`

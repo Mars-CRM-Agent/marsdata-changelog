@@ -7,10 +7,12 @@
 
 ## Preview updates
 
-![Describe a scene, get a short video](assets/crm-short-videos-from-a-description.en.webp)
+![Hear a Douyin stream's chat in a minute](assets/crm-douyin-live-room-comments.en.webp)
 
 *Illustration using fictional demo data.*
 
+- **2026-12-08** · [Hear a Douyin stream's chat in a minute](releases/crm-2026-12-08-douyin-live-room-comments.md) · Preview · `0.1.1.16330`
+- **2026-12-08** · [Hands busy? Mars reads it to you](releases/crm-2026-12-08-spoken-replies.md) · Preview · `0.1.1.16330`
 - **2026-12-07** · [Describe a scene, get a short video](releases/crm-2026-12-07-short-videos-from-a-description.md) · Preview · `0.1.1.16117`
 - **2026-12-06** · [Say it once, and WeChat gets done](releases/crm-2026-12-06-dot-runs-your-iphone.md) · Preview · `0.1.1.15959`
 - **2026-12-03** · [Met a client? It's already on file](releases/crm-2026-12-03-client-timeline-filing.md) · Preview · `0.1.1.15631`
