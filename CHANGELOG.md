@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Big jobs run to the end, no nudging](releases/crm-2026-12-09-big-jobs-finish-unattended.md)
+
+**Preview** · 2026-12-09 · `0.1.1.16579`
+
+Give Mars a big job and it saves each part, then picks up the next one by itself until the job is done.
+
+![Big jobs run to the end, no nudging](assets/crm-big-jobs-finish-unattended.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Hear a Douyin stream's chat in a minute](releases/crm-2026-12-08-douyin-live-room-comments.md)
 
 **Preview** · 2026-12-08 · `0.1.1.16330`

@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 100,
+  "updates": 101,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -35,6 +35,12 @@
     "assets/crm-ask-mars-when-search-misses.phone.zh-TW.webp",
     "assets/crm-ask-mars-when-search-misses.webp",
     "assets/crm-ask-mars-when-search-misses.zh-TW.webp",
+    "assets/crm-big-jobs-finish-unattended.en.webp",
+    "assets/crm-big-jobs-finish-unattended.phone.en.webp",
+    "assets/crm-big-jobs-finish-unattended.phone.webp",
+    "assets/crm-big-jobs-finish-unattended.phone.zh-TW.webp",
+    "assets/crm-big-jobs-finish-unattended.webp",
+    "assets/crm-big-jobs-finish-unattended.zh-TW.webp",
     "assets/crm-cited-link-titles.en.webp",
     "assets/crm-cited-link-titles.webp",
     "assets/crm-cited-link-titles.zh-TW.webp",
@@ -722,6 +728,9 @@
     "releases/crm-2026-12-08-douyin-live-room-comments.zh-HK.md",
     "releases/crm-2026-12-08-spoken-replies.md",
     "releases/crm-2026-12-08-spoken-replies.zh-CN.md",
-    "releases/crm-2026-12-08-spoken-replies.zh-HK.md"
+    "releases/crm-2026-12-08-spoken-replies.zh-HK.md",
+    "releases/crm-2026-12-09-big-jobs-finish-unattended.md",
+    "releases/crm-2026-12-09-big-jobs-finish-unattended.zh-CN.md",
+    "releases/crm-2026-12-09-big-jobs-finish-unattended.zh-HK.md"
   ]
 }

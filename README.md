@@ -7,10 +7,11 @@
 
 ## Preview updates
 
-![Hear a Douyin stream's chat in a minute](assets/crm-douyin-live-room-comments.en.webp)
+![Big jobs run to the end, no nudging](assets/crm-big-jobs-finish-unattended.en.webp)
 
 *Illustration using fictional demo data.*
 
+- **2026-12-09** · [Big jobs run to the end, no nudging](releases/crm-2026-12-09-big-jobs-finish-unattended.md) · Preview · `0.1.1.16579`
 - **2026-12-08** · [Hear a Douyin stream's chat in a minute](releases/crm-2026-12-08-douyin-live-room-comments.md) · Preview · `0.1.1.16330`
 - **2026-12-08** · [Hands busy? Mars reads it to you](releases/crm-2026-12-08-spoken-replies.md) · Preview · `0.1.1.16330`
 - **2026-12-07** · [Describe a scene, get a short video](releases/crm-2026-12-07-short-videos-from-a-description.md) · Preview · `0.1.1.16117`

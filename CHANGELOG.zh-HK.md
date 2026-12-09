@@ -7,6 +7,16 @@
 
 ## 預覽版更新
 
+### [大活一口氣做完，不用你喊「繼續」](releases/crm-2026-12-09-big-jobs-finish-unattended.zh-HK.md)
+
+**預覽** · 2026-12-09 · `0.1.1.16579`
+
+交給 Mars 一件大活，它每做完一段先存好結果，再自己接着做下一段，直到做完。
+
+![大活一口氣做完，不用你喊「繼續」](assets/crm-big-jobs-finish-unattended.zh-TW.webp)
+
+*示意圖，使用虛構演示資料。*
+
 ### [直播間在聊什麼，Mars 替你聽](releases/crm-2026-12-08-douyin-live-room-comments.zh-HK.md)
 
 **預覽** · 2026-12-08 · `0.1.1.16330`

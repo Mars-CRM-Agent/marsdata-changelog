@@ -7,10 +7,11 @@
 
 ## 預覽版更新
 
-![直播間在聊什麼，Mars 替你聽](assets/crm-douyin-live-room-comments.zh-TW.webp)
+![大活一口氣做完，不用你喊「繼續」](assets/crm-big-jobs-finish-unattended.zh-TW.webp)
 
 *示意圖，使用虛構演示資料。*
 
+- **2026-12-09** · [大活一口氣做完，不用你喊「繼續」](releases/crm-2026-12-09-big-jobs-finish-unattended.zh-HK.md) · 預覽 · `0.1.1.16579`
 - **2026-12-08** · [直播間在聊什麼，Mars 替你聽](releases/crm-2026-12-08-douyin-live-room-comments.zh-HK.md) · 預覽 · `0.1.1.16330`
 - **2026-12-08** · [問完就聽，不用盯着屏幕](releases/crm-2026-12-08-spoken-replies.zh-HK.md) · 預覽 · `0.1.1.16330`
 - **2026-12-07** · [説出畫面，短視頻就做好了](releases/crm-2026-12-07-short-videos-from-a-description.zh-HK.md) · 預覽 · `0.1.1.16117`
