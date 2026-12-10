@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 101,
+  "updates": 102,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -159,6 +159,12 @@
     "assets/crm-keyboard-shortcuts-everywhere.phone.zh-TW.webp",
     "assets/crm-keyboard-shortcuts-everywhere.webp",
     "assets/crm-keyboard-shortcuts-everywhere.zh-TW.webp",
+    "assets/crm-learns-how-you-write.en.webp",
+    "assets/crm-learns-how-you-write.phone.en.webp",
+    "assets/crm-learns-how-you-write.phone.webp",
+    "assets/crm-learns-how-you-write.phone.zh-TW.webp",
+    "assets/crm-learns-how-you-write.webp",
+    "assets/crm-learns-how-you-write.zh-TW.webp",
     "assets/crm-library-batch-download.en.webp",
     "assets/crm-library-batch-download.phone.en.webp",
     "assets/crm-library-batch-download.phone.webp",
@@ -731,6 +737,9 @@
     "releases/crm-2026-12-08-spoken-replies.zh-HK.md",
     "releases/crm-2026-12-09-big-jobs-finish-unattended.md",
     "releases/crm-2026-12-09-big-jobs-finish-unattended.zh-CN.md",
-    "releases/crm-2026-12-09-big-jobs-finish-unattended.zh-HK.md"
+    "releases/crm-2026-12-09-big-jobs-finish-unattended.zh-HK.md",
+    "releases/crm-2026-12-10-learns-how-you-write.md",
+    "releases/crm-2026-12-10-learns-how-you-write.zh-CN.md",
+    "releases/crm-2026-12-10-learns-how-you-write.zh-HK.md"
   ]
 }

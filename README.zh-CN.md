@@ -7,10 +7,11 @@
 
 ## 预览版更新
 
-![大活一口气做完，不用你喊「继续」](assets/crm-big-jobs-finish-unattended.webp)
+![你怎么改文案，Mars 就怎么学](assets/crm-learns-how-you-write.webp)
 
 *示意图，使用虚构演示数据。*
 
+- **2026-12-10** · [你怎么改文案，Mars 就怎么学](releases/crm-2026-12-10-learns-how-you-write.zh-CN.md) · 预览 · `0.1.1.16781`
 - **2026-12-09** · [大活一口气做完，不用你喊「继续」](releases/crm-2026-12-09-big-jobs-finish-unattended.zh-CN.md) · 预览 · `0.1.1.16579`
 - **2026-12-08** · [直播间在聊什么，Mars 替你听](releases/crm-2026-12-08-douyin-live-room-comments.zh-CN.md) · 预览 · `0.1.1.16330`
 - **2026-12-08** · [问完就听，不用盯着屏幕](releases/crm-2026-12-08-spoken-replies.zh-CN.md) · 预览 · `0.1.1.16330`

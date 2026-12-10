@@ -7,6 +7,16 @@
 
 ## 预览版更新
 
+### [你怎么改文案，Mars 就怎么学](releases/crm-2026-12-10-learns-how-you-write.zh-CN.md)
+
+**预览** · 2026-12-10 · `0.1.1.16781`
+
+Mars 从你复制和改过的文案里学你的写法，攒够 5 条改动后问你一次，要不要存成「我的回复风格」。
+
+![你怎么改文案，Mars 就怎么学](assets/crm-learns-how-you-write.webp)
+
+*示意图，使用虚构演示数据。*
+
 ### [大活一口气做完，不用你喊「继续」](releases/crm-2026-12-09-big-jobs-finish-unattended.zh-CN.md)
 
 **预览** · 2026-12-09 · `0.1.1.16579`

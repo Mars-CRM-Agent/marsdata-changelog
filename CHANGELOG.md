@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Fix a draft, and Mars picks up your tone](releases/crm-2026-12-10-learns-how-you-write.md)
+
+**Preview** · 2026-12-10 · `0.1.1.16781`
+
+Mars learns your writing from the drafts you copy and edit, and after 5 edits asks once whether to save it as your reply style.
+
+![Fix a draft, and Mars picks up your tone](assets/crm-learns-how-you-write.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Big jobs run to the end, no nudging](releases/crm-2026-12-09-big-jobs-finish-unattended.md)
 
 **Preview** · 2026-12-09 · `0.1.1.16579`
