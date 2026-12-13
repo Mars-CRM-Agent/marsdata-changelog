@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 102,
+  "updates": 103,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -19,6 +19,12 @@
     "assets/crm-add-to-a-running-answer.phone.zh-TW.webp",
     "assets/crm-add-to-a-running-answer.webp",
     "assets/crm-add-to-a-running-answer.zh-TW.webp",
+    "assets/crm-advice-states-its-premise.en.webp",
+    "assets/crm-advice-states-its-premise.phone.en.webp",
+    "assets/crm-advice-states-its-premise.phone.webp",
+    "assets/crm-advice-states-its-premise.phone.zh-TW.webp",
+    "assets/crm-advice-states-its-premise.webp",
+    "assets/crm-advice-states-its-premise.zh-TW.webp",
     "assets/crm-answers-that-keep-going.en.webp",
     "assets/crm-answers-that-keep-going.webp",
     "assets/crm-answers-that-keep-going.zh-TW.webp",
@@ -740,6 +746,9 @@
     "releases/crm-2026-12-09-big-jobs-finish-unattended.zh-HK.md",
     "releases/crm-2026-12-10-learns-how-you-write.md",
     "releases/crm-2026-12-10-learns-how-you-write.zh-CN.md",
-    "releases/crm-2026-12-10-learns-how-you-write.zh-HK.md"
+    "releases/crm-2026-12-10-learns-how-you-write.zh-HK.md",
+    "releases/crm-2026-12-13-advice-states-its-premise.md",
+    "releases/crm-2026-12-13-advice-states-its-premise.zh-CN.md",
+    "releases/crm-2026-12-13-advice-states-its-premise.zh-HK.md"
   ]
 }

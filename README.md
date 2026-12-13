@@ -7,10 +7,11 @@
 
 ## Preview updates
 
-![Fix a draft, and Mars picks up your tone](assets/crm-learns-how-you-write.en.webp)
+![Missing details? Mars states its premise](assets/crm-advice-states-its-premise.en.webp)
 
 *Illustration using fictional demo data.*
 
+- **2026-12-13** · [Missing details? Mars states its premise](releases/crm-2026-12-13-advice-states-its-premise.md) · Preview · `0.1.1.17341`
 - **2026-12-10** · [Fix a draft, and Mars picks up your tone](releases/crm-2026-12-10-learns-how-you-write.md) · Preview · `0.1.1.16781`
 - **2026-12-09** · [Big jobs run to the end, no nudging](releases/crm-2026-12-09-big-jobs-finish-unattended.md) · Preview · `0.1.1.16579`
 - **2026-12-08** · [Hear a Douyin stream's chat in a minute](releases/crm-2026-12-08-douyin-live-room-comments.md) · Preview · `0.1.1.16330`

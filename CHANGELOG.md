@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Missing details? Mars states its premise](releases/crm-2026-12-13-advice-states-its-premise.md)
+
+**Preview** · 2026-12-13 · `0.1.1.17341`
+
+When advice depends on something you did not say, Mars opens with the premise it took, and checks a fact it may have misheard before using it.
+
+![Missing details? Mars states its premise](assets/crm-advice-states-its-premise.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Fix a draft, and Mars picks up your tone](releases/crm-2026-12-10-learns-how-you-write.md)
 
 **Preview** · 2026-12-10 · `0.1.1.16781`

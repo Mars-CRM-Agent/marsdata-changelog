@@ -7,6 +7,16 @@
 
 ## 预览版更新
 
+### [没说清的前提，Mars 先讲明再给建议](releases/crm-2026-12-13-advice-states-its-premise.zh-CN.md)
+
+**预览** · 2026-12-13 · `0.1.1.17341`
+
+建议要用到你没说的前提时，Mars 第一句先讲明按什么前提来；可能听错的事，先跟你确认再用。
+
+![没说清的前提，Mars 先讲明再给建议](assets/crm-advice-states-its-premise.webp)
+
+*示意图，使用虚构演示数据。*
+
 ### [你怎么改文案，Mars 就怎么学](releases/crm-2026-12-10-learns-how-you-write.zh-CN.md)
 
 **预览** · 2026-12-10 · `0.1.1.16781`
