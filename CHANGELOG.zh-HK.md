@@ -7,6 +7,16 @@
 
 ## 預覽版更新
 
+### [傳一段視頻，細微的表情變化逐個定格](releases/crm-2026-12-15-micro-expressions-in-a-video.zh-HK.md)
+
+**預覽** · 2026-12-15 · `0.1.1.17757`
+
+發一段有人説話的視頻，Mars 找出表情和語氣偏離常態的瞬間，再在分析舞台上逐個定格回看。
+
+![傳一段視頻，細微的表情變化逐個定格](assets/crm-micro-expressions-in-a-video.zh-TW.webp)
+
+*示意圖，使用虛構演示資料。*
+
 ### [沒説清的前提，Mars 先講明再給建議](releases/crm-2026-12-13-advice-states-its-premise.zh-HK.md)
 
 **預覽** · 2026-12-13 · `0.1.1.17341`

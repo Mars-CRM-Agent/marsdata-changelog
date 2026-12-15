@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Send a video, read the face behind it](releases/crm-2026-12-15-micro-expressions-in-a-video.md)
+
+**Preview** · 2026-12-15 · `0.1.1.17757`
+
+Send a video of someone talking and Mars finds the moments their face and voice break from their usual self, then freezes each one on the analysis stage.
+
+![Send a video, read the face behind it](assets/crm-micro-expressions-in-a-video.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Missing details? Mars states its premise](releases/crm-2026-12-13-advice-states-its-premise.md)
 
 **Preview** · 2026-12-13 · `0.1.1.17341`

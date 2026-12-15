@@ -7,10 +7,11 @@
 
 ## 预览版更新
 
-![没说清的前提，Mars 先讲明再给建议](assets/crm-advice-states-its-premise.webp)
+![传一段视频，细微的表情变化逐个定格](assets/crm-micro-expressions-in-a-video.webp)
 
 *示意图，使用虚构演示数据。*
 
+- **2026-12-15** · [传一段视频，细微的表情变化逐个定格](releases/crm-2026-12-15-micro-expressions-in-a-video.zh-CN.md) · 预览 · `0.1.1.17757`
 - **2026-12-13** · [没说清的前提，Mars 先讲明再给建议](releases/crm-2026-12-13-advice-states-its-premise.zh-CN.md) · 预览 · `0.1.1.17341`
 - **2026-12-10** · [你怎么改文案，Mars 就怎么学](releases/crm-2026-12-10-learns-how-you-write.zh-CN.md) · 预览 · `0.1.1.16781`
 - **2026-12-09** · [大活一口气做完，不用你喊「继续」](releases/crm-2026-12-09-big-jobs-finish-unattended.zh-CN.md) · 预览 · `0.1.1.16579`

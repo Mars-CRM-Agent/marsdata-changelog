@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 103,
+  "updates": 104,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -257,6 +257,12 @@
     "assets/crm-meeting-recording-report-deck.phone.zh-TW.webp",
     "assets/crm-meeting-recording-report-deck.webp",
     "assets/crm-meeting-recording-report-deck.zh-TW.webp",
+    "assets/crm-micro-expressions-in-a-video.en.webp",
+    "assets/crm-micro-expressions-in-a-video.phone.en.webp",
+    "assets/crm-micro-expressions-in-a-video.phone.webp",
+    "assets/crm-micro-expressions-in-a-video.phone.zh-TW.webp",
+    "assets/crm-micro-expressions-in-a-video.webp",
+    "assets/crm-micro-expressions-in-a-video.zh-TW.webp",
     "assets/crm-model-choice-follows-you.en.webp",
     "assets/crm-model-choice-follows-you.phone.en.webp",
     "assets/crm-model-choice-follows-you.phone.webp",
@@ -749,6 +755,9 @@
     "releases/crm-2026-12-10-learns-how-you-write.zh-HK.md",
     "releases/crm-2026-12-13-advice-states-its-premise.md",
     "releases/crm-2026-12-13-advice-states-its-premise.zh-CN.md",
-    "releases/crm-2026-12-13-advice-states-its-premise.zh-HK.md"
+    "releases/crm-2026-12-13-advice-states-its-premise.zh-HK.md",
+    "releases/crm-2026-12-15-micro-expressions-in-a-video.md",
+    "releases/crm-2026-12-15-micro-expressions-in-a-video.zh-CN.md",
+    "releases/crm-2026-12-15-micro-expressions-in-a-video.zh-HK.md"
   ]
 }
