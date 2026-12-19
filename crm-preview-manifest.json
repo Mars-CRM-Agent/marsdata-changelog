@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 104,
+  "updates": 105,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -441,6 +441,12 @@
     "assets/crm-what-mars-learned-with-sources.en.webp",
     "assets/crm-what-mars-learned-with-sources.webp",
     "assets/crm-what-mars-learned-with-sources.zh-TW.webp",
+    "assets/crm-windows-app-in-microsoft-store.en.webp",
+    "assets/crm-windows-app-in-microsoft-store.phone.en.webp",
+    "assets/crm-windows-app-in-microsoft-store.phone.webp",
+    "assets/crm-windows-app-in-microsoft-store.phone.zh-TW.webp",
+    "assets/crm-windows-app-in-microsoft-store.webp",
+    "assets/crm-windows-app-in-microsoft-store.zh-TW.webp",
     "assets/crm-write-files-to-the-library.en.webp",
     "assets/crm-write-files-to-the-library.webp",
     "assets/crm-write-files-to-the-library.zh-TW.webp",
@@ -758,6 +764,9 @@
     "releases/crm-2026-12-13-advice-states-its-premise.zh-HK.md",
     "releases/crm-2026-12-15-micro-expressions-in-a-video.md",
     "releases/crm-2026-12-15-micro-expressions-in-a-video.zh-CN.md",
-    "releases/crm-2026-12-15-micro-expressions-in-a-video.zh-HK.md"
+    "releases/crm-2026-12-15-micro-expressions-in-a-video.zh-HK.md",
+    "releases/crm-2026-12-19-windows-app-in-microsoft-store.md",
+    "releases/crm-2026-12-19-windows-app-in-microsoft-store.zh-CN.md",
+    "releases/crm-2026-12-19-windows-app-in-microsoft-store.zh-HK.md"
   ]
 }

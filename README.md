@@ -7,10 +7,11 @@
 
 ## Preview updates
 
-![Send a video, read the face behind it](assets/crm-micro-expressions-in-a-video.en.webp)
+![Your Windows PC now runs Mars natively](assets/crm-windows-app-in-microsoft-store.en.webp)
 
 *Illustration using fictional demo data.*
 
+- **2026-12-19** · [Your Windows PC now runs Mars natively](releases/crm-2026-12-19-windows-app-in-microsoft-store.md) · Preview · `0.1.1.18151`
 - **2026-12-15** · [Send a video, read the face behind it](releases/crm-2026-12-15-micro-expressions-in-a-video.md) · Preview · `0.1.1.17757`
 - **2026-12-13** · [Missing details? Mars states its premise](releases/crm-2026-12-13-advice-states-its-premise.md) · Preview · `0.1.1.17341`
 - **2026-12-10** · [Fix a draft, and Mars picks up your tone](releases/crm-2026-12-10-learns-how-you-write.md) · Preview · `0.1.1.16781`

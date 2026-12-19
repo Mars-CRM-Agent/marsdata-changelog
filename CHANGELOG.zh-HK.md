@@ -7,6 +7,16 @@
 
 ## 預覽版更新
 
+### [Windows 電腦也能裝 Mars，微軟商店一鍵安裝](releases/crm-2026-12-19-windows-app-in-microsoft-store.zh-HK.md)
+
+**預覽** · 2026-12-19 · `0.1.1.18151`
+
+Mars 推出 Windows 應用：從 marsdata.ai/download 進入微軟商店安裝，用網頁版和 iPhone、iPad、Mac、安卓上的同一賬號登錄，接着用。
+
+![Windows 電腦也能裝 Mars，微軟商店一鍵安裝](assets/crm-windows-app-in-microsoft-store.zh-TW.webp)
+
+*示意圖，使用虛構演示資料。*
+
 ### [傳一段視頻，細微的表情變化逐個定格](releases/crm-2026-12-15-micro-expressions-in-a-video.zh-HK.md)
 
 **預覽** · 2026-12-15 · `0.1.1.17757`

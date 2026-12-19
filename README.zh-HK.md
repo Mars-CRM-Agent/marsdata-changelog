@@ -7,10 +7,11 @@
 
 ## 預覽版更新
 
-![傳一段視頻，細微的表情變化逐個定格](assets/crm-micro-expressions-in-a-video.zh-TW.webp)
+![Windows 電腦也能裝 Mars，微軟商店一鍵安裝](assets/crm-windows-app-in-microsoft-store.zh-TW.webp)
 
 *示意圖，使用虛構演示資料。*
 
+- **2026-12-19** · [Windows 電腦也能裝 Mars，微軟商店一鍵安裝](releases/crm-2026-12-19-windows-app-in-microsoft-store.zh-HK.md) · 預覽 · `0.1.1.18151`
 - **2026-12-15** · [傳一段視頻，細微的表情變化逐個定格](releases/crm-2026-12-15-micro-expressions-in-a-video.zh-HK.md) · 預覽 · `0.1.1.17757`
 - **2026-12-13** · [沒説清的前提，Mars 先講明再給建議](releases/crm-2026-12-13-advice-states-its-premise.zh-HK.md) · 預覽 · `0.1.1.17341`
 - **2026-12-10** · [你怎麼改文案，Mars 就怎麼學](releases/crm-2026-12-10-learns-how-you-write.zh-HK.md) · 預覽 · `0.1.1.16781`

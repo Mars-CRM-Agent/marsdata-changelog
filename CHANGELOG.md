@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Your Windows PC now runs Mars natively](releases/crm-2026-12-19-windows-app-in-microsoft-store.md)
+
+**Preview** · 2026-12-19 · `0.1.1.18151`
+
+Mars now has a Windows app in the Microsoft Store: install it from marsdata.ai/download and sign in with the account you already use on the web, iPhone, iPad, Mac and Android.
+
+![Your Windows PC now runs Mars natively](assets/crm-windows-app-in-microsoft-store.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Send a video, read the face behind it](releases/crm-2026-12-15-micro-expressions-in-a-video.md)
 
 **Preview** · 2026-12-15 · `0.1.1.17757`
