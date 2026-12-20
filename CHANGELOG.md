@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Five chats running, none of them waiting](releases/crm-2026-12-20-five-chats-at-a-time.md)
+
+**Preview** · 2026-12-20 · `0.1.1.17801`
+
+Several conversations now answer at the same time: while one answer is still being written, open a new chat and ask the next thing; on iPhone and iPad up to five answer together.
+
+![Five chats running, none of them waiting](assets/crm-five-chats-at-a-time.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Your Windows PC now runs Mars natively](releases/crm-2026-12-19-windows-app-in-microsoft-store.md)
 
 **Preview** · 2026-12-19 · `0.1.1.18151`

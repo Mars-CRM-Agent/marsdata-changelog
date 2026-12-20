@@ -7,10 +7,11 @@
 
 ## 预览版更新
 
-![Windows 电脑也能装 Mars，微软商店一键安装](assets/crm-windows-app-in-microsoft-store.webp)
+![这个还在回答，下一件事已经开问](assets/crm-five-chats-at-a-time.webp)
 
 *示意图，使用虚构演示数据。*
 
+- **2026-12-20** · [这个还在回答，下一件事已经开问](releases/crm-2026-12-20-five-chats-at-a-time.zh-CN.md) · 预览 · `0.1.1.17801`
 - **2026-12-19** · [Windows 电脑也能装 Mars，微软商店一键安装](releases/crm-2026-12-19-windows-app-in-microsoft-store.zh-CN.md) · 预览 · `0.1.1.18151`
 - **2026-12-15** · [传一段视频，细微的表情变化逐个定格](releases/crm-2026-12-15-micro-expressions-in-a-video.zh-CN.md) · 预览 · `0.1.1.17757`
 - **2026-12-13** · [没说清的前提，Mars 先讲明再给建议](releases/crm-2026-12-13-advice-states-its-premise.zh-CN.md) · 预览 · `0.1.1.17341`

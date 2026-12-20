@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 105,
+  "updates": 106,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -135,6 +135,12 @@
     "assets/crm-find-in-chat-and-a-new-answer-menu.en.webp",
     "assets/crm-find-in-chat-and-a-new-answer-menu.webp",
     "assets/crm-find-in-chat-and-a-new-answer-menu.zh-TW.webp",
+    "assets/crm-five-chats-at-a-time.en.webp",
+    "assets/crm-five-chats-at-a-time.phone.en.webp",
+    "assets/crm-five-chats-at-a-time.phone.webp",
+    "assets/crm-five-chats-at-a-time.phone.zh-TW.webp",
+    "assets/crm-five-chats-at-a-time.webp",
+    "assets/crm-five-chats-at-a-time.zh-TW.webp",
     "assets/crm-french-italian-spanish.en.webp",
     "assets/crm-french-italian-spanish.phone.en.webp",
     "assets/crm-french-italian-spanish.phone.webp",
@@ -767,6 +773,9 @@
     "releases/crm-2026-12-15-micro-expressions-in-a-video.zh-HK.md",
     "releases/crm-2026-12-19-windows-app-in-microsoft-store.md",
     "releases/crm-2026-12-19-windows-app-in-microsoft-store.zh-CN.md",
-    "releases/crm-2026-12-19-windows-app-in-microsoft-store.zh-HK.md"
+    "releases/crm-2026-12-19-windows-app-in-microsoft-store.zh-HK.md",
+    "releases/crm-2026-12-20-five-chats-at-a-time.md",
+    "releases/crm-2026-12-20-five-chats-at-a-time.zh-CN.md",
+    "releases/crm-2026-12-20-five-chats-at-a-time.zh-HK.md"
   ]
 }

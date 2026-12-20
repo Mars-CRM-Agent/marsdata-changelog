@@ -7,6 +7,16 @@
 
 ## 预览版更新
 
+### [这个还在回答，下一件事已经开问](releases/crm-2026-12-20-five-chats-at-a-time.zh-CN.md)
+
+**预览** · 2026-12-20 · `0.1.1.17801`
+
+多个对话可以同时回答：上一个还在写，就能新开对话问下一件事；iPhone 和 iPad 上最多 5 个一起回答。
+
+![这个还在回答，下一件事已经开问](assets/crm-five-chats-at-a-time.webp)
+
+*示意图，使用虚构演示数据。*
+
 ### [Windows 电脑也能装 Mars，微软商店一键安装](releases/crm-2026-12-19-windows-app-in-microsoft-store.zh-CN.md)
 
 **预览** · 2026-12-19 · `0.1.1.18151`
