@@ -7,6 +7,16 @@
 
 ## 预览版更新
 
+### [截图顺序乱了？拖一下就排好](releases/crm-2026-12-21-drag-attachments-into-order.zh-CN.md)
+
+**预览** · 2026-12-21 · `0.1.1.18160`
+
+附件可以排顺序了：电脑上按住拖动，手机上长按再拖，消息按你排好的顺序发给 Mars。
+
+![截图顺序乱了？拖一下就排好](assets/crm-drag-attachments-into-order.webp)
+
+*示意图，使用虚构演示数据。*
+
 ### [这个还在回答，下一件事已经开问](releases/crm-2026-12-20-five-chats-at-a-time.zh-CN.md)
 
 **预览** · 2026-12-20 · `0.1.1.17801`

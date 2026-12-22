@@ -7,10 +7,11 @@
 
 ## 預覽版更新
 
-![這個還在回答，下一件事已經開問](assets/crm-five-chats-at-a-time.zh-TW.webp)
+![截圖順序亂了？拖一下就排好](assets/crm-drag-attachments-into-order.zh-TW.webp)
 
 *示意圖，使用虛構演示資料。*
 
+- **2026-12-21** · [截圖順序亂了？拖一下就排好](releases/crm-2026-12-21-drag-attachments-into-order.zh-HK.md) · 預覽 · `0.1.1.18160`
 - **2026-12-20** · [這個還在回答，下一件事已經開問](releases/crm-2026-12-20-five-chats-at-a-time.zh-HK.md) · 預覽 · `0.1.1.17801`
 - **2026-12-19** · [Windows 電腦也能裝 Mars，微軟商店一鍵安裝](releases/crm-2026-12-19-windows-app-in-microsoft-store.zh-HK.md) · 預覽 · `0.1.1.18151`
 - **2026-12-15** · [傳一段視頻，細微的表情變化逐個定格](releases/crm-2026-12-15-micro-expressions-in-a-video.zh-HK.md) · 預覽 · `0.1.1.17757`

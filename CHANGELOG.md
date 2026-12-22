@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Screenshots in the order it happened](releases/crm-2026-12-21-drag-attachments-into-order.md)
+
+**Preview** · 2026-12-21 · `0.1.1.18160`
+
+Attached files can now be put in order before you send: drag them on a computer, long-press and drag them on a phone, and Mars receives them in the order shown.
+
+![Screenshots in the order it happened](assets/crm-drag-attachments-into-order.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Five chats running, none of them waiting](releases/crm-2026-12-20-five-chats-at-a-time.md)
 
 **Preview** · 2026-12-20 · `0.1.1.17801`

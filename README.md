@@ -7,10 +7,11 @@
 
 ## Preview updates
 
-![Five chats running, none of them waiting](assets/crm-five-chats-at-a-time.en.webp)
+![Screenshots in the order it happened](assets/crm-drag-attachments-into-order.en.webp)
 
 *Illustration using fictional demo data.*
 
+- **2026-12-21** · [Screenshots in the order it happened](releases/crm-2026-12-21-drag-attachments-into-order.md) · Preview · `0.1.1.18160`
 - **2026-12-20** · [Five chats running, none of them waiting](releases/crm-2026-12-20-five-chats-at-a-time.md) · Preview · `0.1.1.17801`
 - **2026-12-19** · [Your Windows PC now runs Mars natively](releases/crm-2026-12-19-windows-app-in-microsoft-store.md) · Preview · `0.1.1.18151`
 - **2026-12-15** · [Send a video, read the face behind it](releases/crm-2026-12-15-micro-expressions-in-a-video.md) · Preview · `0.1.1.17757`

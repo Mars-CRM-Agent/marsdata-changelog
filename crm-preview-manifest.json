@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 106,
+  "updates": 107,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -107,6 +107,12 @@
     "assets/crm-douyin-live-room-comments.phone.zh-TW.webp",
     "assets/crm-douyin-live-room-comments.webp",
     "assets/crm-douyin-live-room-comments.zh-TW.webp",
+    "assets/crm-drag-attachments-into-order.en.webp",
+    "assets/crm-drag-attachments-into-order.phone.en.webp",
+    "assets/crm-drag-attachments-into-order.phone.webp",
+    "assets/crm-drag-attachments-into-order.phone.zh-TW.webp",
+    "assets/crm-drag-attachments-into-order.webp",
+    "assets/crm-drag-attachments-into-order.zh-TW.webp",
     "assets/crm-edit-your-question.en.webp",
     "assets/crm-edit-your-question.phone.en.webp",
     "assets/crm-edit-your-question.phone.webp",
@@ -776,6 +782,9 @@
     "releases/crm-2026-12-19-windows-app-in-microsoft-store.zh-HK.md",
     "releases/crm-2026-12-20-five-chats-at-a-time.md",
     "releases/crm-2026-12-20-five-chats-at-a-time.zh-CN.md",
-    "releases/crm-2026-12-20-five-chats-at-a-time.zh-HK.md"
+    "releases/crm-2026-12-20-five-chats-at-a-time.zh-HK.md",
+    "releases/crm-2026-12-21-drag-attachments-into-order.md",
+    "releases/crm-2026-12-21-drag-attachments-into-order.zh-CN.md",
+    "releases/crm-2026-12-21-drag-attachments-into-order.zh-HK.md"
   ]
 }
