@@ -7,6 +7,16 @@
 
 ## 預覽版更新
 
+### [關係顧問、復盤教練，Dot 一人分飾多角](releases/crm-2026-12-22-dot-roles-for-every-need.zh-HK.md)
+
+**預覽** · 2026-12-22 · `0.1.1.18485`
+
+Dot 有了角色：關係顧問、復盤教練、銷售跟進、情感傾聽，選一個就在它自己的對話裏聊，也能自己新建角色。
+
+![關係顧問、復盤教練，Dot 一人分飾多角](assets/crm-dot-roles-for-every-need.zh-TW.webp)
+
+*示意圖，使用虛構演示資料。*
+
 ### [截圖順序亂了？拖一下就排好](releases/crm-2026-12-21-drag-attachments-into-order.zh-HK.md)
 
 **預覽** · 2026-12-21 · `0.1.1.18160`

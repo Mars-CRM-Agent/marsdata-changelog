@@ -7,10 +7,11 @@
 
 ## 預覽版更新
 
-![截圖順序亂了？拖一下就排好](assets/crm-drag-attachments-into-order.zh-TW.webp)
+![關係顧問、復盤教練，Dot 一人分飾多角](assets/crm-dot-roles-for-every-need.zh-TW.webp)
 
 *示意圖，使用虛構演示資料。*
 
+- **2026-12-22** · [關係顧問、復盤教練，Dot 一人分飾多角](releases/crm-2026-12-22-dot-roles-for-every-need.zh-HK.md) · 預覽 · `0.1.1.18485`
 - **2026-12-21** · [截圖順序亂了？拖一下就排好](releases/crm-2026-12-21-drag-attachments-into-order.zh-HK.md) · 預覽 · `0.1.1.18160`
 - **2026-12-20** · [這個還在回答，下一件事已經開問](releases/crm-2026-12-20-five-chats-at-a-time.zh-HK.md) · 預覽 · `0.1.1.17801`
 - **2026-12-19** · [Windows 電腦也能裝 Mars，微軟商店一鍵安裝](releases/crm-2026-12-19-windows-app-in-microsoft-store.zh-HK.md) · 預覽 · `0.1.1.18151`

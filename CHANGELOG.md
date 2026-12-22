@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Coach or listener? Dot plays the role](releases/crm-2026-12-22-dot-roles-for-every-need.md)
+
+**Preview** · 2026-12-22 · `0.1.1.18485`
+
+Dot now plays roles: pick Relationship Advisor, Review Coach, Sales Follow-up or Listener and talk in that role's own conversation, or create a role of your own.
+
+![Coach or listener? Dot plays the role](assets/crm-dot-roles-for-every-need.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Screenshots in the order it happened](releases/crm-2026-12-21-drag-attachments-into-order.md)
 
 **Preview** · 2026-12-21 · `0.1.1.18160`

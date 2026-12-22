@@ -7,10 +7,11 @@
 
 ## Preview updates
 
-![Screenshots in the order it happened](assets/crm-drag-attachments-into-order.en.webp)
+![Coach or listener? Dot plays the role](assets/crm-dot-roles-for-every-need.en.webp)
 
 *Illustration using fictional demo data.*
 
+- **2026-12-22** · [Coach or listener? Dot plays the role](releases/crm-2026-12-22-dot-roles-for-every-need.md) · Preview · `0.1.1.18485`
 - **2026-12-21** · [Screenshots in the order it happened](releases/crm-2026-12-21-drag-attachments-into-order.md) · Preview · `0.1.1.18160`
 - **2026-12-20** · [Five chats running, none of them waiting](releases/crm-2026-12-20-five-chats-at-a-time.md) · Preview · `0.1.1.17801`
 - **2026-12-19** · [Your Windows PC now runs Mars natively](releases/crm-2026-12-19-windows-app-in-microsoft-store.md) · Preview · `0.1.1.18151`

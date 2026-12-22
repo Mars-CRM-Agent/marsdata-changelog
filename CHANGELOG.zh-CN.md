@@ -7,6 +7,16 @@
 
 ## 预览版更新
 
+### [关系顾问、复盘教练，Dot 一人分饰多角](releases/crm-2026-12-22-dot-roles-for-every-need.zh-CN.md)
+
+**预览** · 2026-12-22 · `0.1.1.18485`
+
+Dot 有了角色：关系顾问、复盘教练、销售跟进、情感倾听，选一个就在它自己的对话里聊，也能自己新建角色。
+
+![关系顾问、复盘教练，Dot 一人分饰多角](assets/crm-dot-roles-for-every-need.webp)
+
+*示意图，使用虚构演示数据。*
+
 ### [截图顺序乱了？拖一下就排好](releases/crm-2026-12-21-drag-attachments-into-order.zh-CN.md)
 
 **预览** · 2026-12-21 · `0.1.1.18160`
