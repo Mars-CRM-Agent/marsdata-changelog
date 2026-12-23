@@ -7,10 +7,11 @@
 
 ## 預覽版更新
 
-![關係顧問、復盤教練，Dot 一人分飾多角](assets/crm-dot-roles-for-every-need.zh-TW.webp)
+![換個新對話，剛才聊的 Mars 還接得上](assets/crm-new-chat-keeps-the-thread.zh-TW.webp)
 
 *示意圖，使用虛構演示資料。*
 
+- **2026-12-23** · [換個新對話，剛才聊的 Mars 還接得上](releases/crm-2026-12-23-new-chat-keeps-the-thread.zh-HK.md) · 預覽 · `0.1.1.18259`
 - **2026-12-22** · [關係顧問、復盤教練，Dot 一人分飾多角](releases/crm-2026-12-22-dot-roles-for-every-need.zh-HK.md) · 預覽 · `0.1.1.18485`
 - **2026-12-21** · [截圖順序亂了？拖一下就排好](releases/crm-2026-12-21-drag-attachments-into-order.zh-HK.md) · 預覽 · `0.1.1.18160`
 - **2026-12-20** · [這個還在回答，下一件事已經開問](releases/crm-2026-12-20-five-chats-at-a-time.zh-HK.md) · 預覽 · `0.1.1.17801`

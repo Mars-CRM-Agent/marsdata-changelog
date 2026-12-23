@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 108,
+  "updates": 109,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -302,6 +302,12 @@
     "assets/crm-native-notifications.en.webp",
     "assets/crm-native-notifications.webp",
     "assets/crm-native-notifications.zh-TW.webp",
+    "assets/crm-new-chat-keeps-the-thread.en.webp",
+    "assets/crm-new-chat-keeps-the-thread.phone.en.webp",
+    "assets/crm-new-chat-keeps-the-thread.phone.webp",
+    "assets/crm-new-chat-keeps-the-thread.phone.zh-TW.webp",
+    "assets/crm-new-chat-keeps-the-thread.webp",
+    "assets/crm-new-chat-keeps-the-thread.zh-TW.webp",
     "assets/crm-newcomer-check-in-rewards.en.webp",
     "assets/crm-newcomer-check-in-rewards.phone.en.webp",
     "assets/crm-newcomer-check-in-rewards.phone.webp",
@@ -794,6 +800,9 @@
     "releases/crm-2026-12-21-drag-attachments-into-order.zh-HK.md",
     "releases/crm-2026-12-22-dot-roles-for-every-need.md",
     "releases/crm-2026-12-22-dot-roles-for-every-need.zh-CN.md",
-    "releases/crm-2026-12-22-dot-roles-for-every-need.zh-HK.md"
+    "releases/crm-2026-12-22-dot-roles-for-every-need.zh-HK.md",
+    "releases/crm-2026-12-23-new-chat-keeps-the-thread.md",
+    "releases/crm-2026-12-23-new-chat-keeps-the-thread.zh-CN.md",
+    "releases/crm-2026-12-23-new-chat-keeps-the-thread.zh-HK.md"
   ]
 }

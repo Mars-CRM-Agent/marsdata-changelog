@@ -7,10 +7,11 @@
 
 ## Preview updates
 
-![Coach or listener? Dot plays the role](assets/crm-dot-roles-for-every-need.en.webp)
+![New chat? Mars is still on the subject](assets/crm-new-chat-keeps-the-thread.en.webp)
 
 *Illustration using fictional demo data.*
 
+- **2026-12-23** · [New chat? Mars is still on the subject](releases/crm-2026-12-23-new-chat-keeps-the-thread.md) · Preview · `0.1.1.18259`
 - **2026-12-22** · [Coach or listener? Dot plays the role](releases/crm-2026-12-22-dot-roles-for-every-need.md) · Preview · `0.1.1.18485`
 - **2026-12-21** · [Screenshots in the order it happened](releases/crm-2026-12-21-drag-attachments-into-order.md) · Preview · `0.1.1.18160`
 - **2026-12-20** · [Five chats running, none of them waiting](releases/crm-2026-12-20-five-chats-at-a-time.md) · Preview · `0.1.1.17801`

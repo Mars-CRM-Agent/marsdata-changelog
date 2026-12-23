@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [New chat? Mars is still on the subject](releases/crm-2026-12-23-new-chat-keeps-the-thread.md)
+
+**Preview** · 2026-12-23 · `0.1.1.18259`
+
+Open a new conversation within 30 minutes and ask a follow-up: Mars picks up what you were just discussing, so you never explain it twice.
+
+![New chat? Mars is still on the subject](assets/crm-new-chat-keeps-the-thread.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [Coach or listener? Dot plays the role](releases/crm-2026-12-22-dot-roles-for-every-need.md)
 
 **Preview** · 2026-12-22 · `0.1.1.18485`

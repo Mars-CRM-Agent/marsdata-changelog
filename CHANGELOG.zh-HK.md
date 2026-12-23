@@ -7,6 +7,16 @@
 
 ## 預覽版更新
 
+### [換個新對話，剛才聊的 Mars 還接得上](releases/crm-2026-12-23-new-chat-keeps-the-thread.zh-HK.md)
+
+**預覽** · 2026-12-23 · `0.1.1.18259`
+
+30 分鐘內新開對話接着問，Mars 接得上剛才聊的事，不用從頭再講一遍。
+
+![換個新對話，剛才聊的 Mars 還接得上](assets/crm-new-chat-keeps-the-thread.zh-TW.webp)
+
+*示意圖，使用虛構演示資料。*
+
 ### [關係顧問、復盤教練，Dot 一人分飾多角](releases/crm-2026-12-22-dot-roles-for-every-need.zh-HK.md)
 
 **預覽** · 2026-12-22 · `0.1.1.18485`
