@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 109,
+  "updates": 110,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -453,6 +453,12 @@
     "assets/crm-vet-creators-by-their-audience.phone.zh-TW.webp",
     "assets/crm-vet-creators-by-their-audience.webp",
     "assets/crm-vet-creators-by-their-audience.zh-TW.webp",
+    "assets/crm-voice-notes-in-one-go.en.webp",
+    "assets/crm-voice-notes-in-one-go.phone.en.webp",
+    "assets/crm-voice-notes-in-one-go.phone.webp",
+    "assets/crm-voice-notes-in-one-go.phone.zh-TW.webp",
+    "assets/crm-voice-notes-in-one-go.webp",
+    "assets/crm-voice-notes-in-one-go.zh-TW.webp",
     "assets/crm-week-start-and-date-format.en.webp",
     "assets/crm-week-start-and-date-format.webp",
     "assets/crm-week-start-and-date-format.zh-TW.webp",
@@ -803,6 +809,9 @@
     "releases/crm-2026-12-22-dot-roles-for-every-need.zh-HK.md",
     "releases/crm-2026-12-23-new-chat-keeps-the-thread.md",
     "releases/crm-2026-12-23-new-chat-keeps-the-thread.zh-CN.md",
-    "releases/crm-2026-12-23-new-chat-keeps-the-thread.zh-HK.md"
+    "releases/crm-2026-12-23-new-chat-keeps-the-thread.zh-HK.md",
+    "releases/crm-2026-12-24-voice-notes-in-one-go.md",
+    "releases/crm-2026-12-24-voice-notes-in-one-go.zh-CN.md",
+    "releases/crm-2026-12-24-voice-notes-in-one-go.zh-HK.md"
   ]
 }

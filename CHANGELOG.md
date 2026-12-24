@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [A burst of voice notes, one clear reply](releases/crm-2026-12-24-voice-notes-in-one-go.md)
+
+**Preview** · 2026-12-24 · `0.1.1.18964`
+
+Attach up to five voice notes or recordings to one message, and Mars listens to them all in order and answers once.
+
+![A burst of voice notes, one clear reply](assets/crm-voice-notes-in-one-go.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [New chat? Mars is still on the subject](releases/crm-2026-12-23-new-chat-keeps-the-thread.md)
 
 **Preview** · 2026-12-23 · `0.1.1.18259`
@@ -281,7 +291,7 @@ Ask about a person and the answer opens with their photo and role, followed by t
 
 **Preview** · 2026-11-11 · `0.1.1.11804`
 
-Invite friends to Mars with your own link: you both get 200 credits when they sign up and 1,000 more when they first subscribe, for up to 100 friends.
+Invite friends to Mars with your own link: they get 200 credits when they sign up, you get 200 after their first message, and you each get 1,000 more when they first subscribe, for up to 100 friends.
 
 ![Bring a friend, you both get credits](assets/crm-invite-friends-earn-credits.en.webp)
 
