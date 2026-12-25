@@ -7,10 +7,11 @@
 
 ## Preview updates
 
-![A burst of voice notes, one clear reply](assets/crm-voice-notes-in-one-go.en.webp)
+![Think out loud, and Mars talks back](assets/crm-mars-live-in-the-browser.en.webp)
 
 *Illustration using fictional demo data.*
 
+- **2026-12-25** · [Think out loud, and Mars talks back](releases/crm-2026-12-25-mars-live-in-the-browser.md) · Preview · `0.1.1.19308`
 - **2026-12-24** · [A burst of voice notes, one clear reply](releases/crm-2026-12-24-voice-notes-in-one-go.md) · Preview · `0.1.1.18964`
 - **2026-12-23** · [New chat? Mars is still on the subject](releases/crm-2026-12-23-new-chat-keeps-the-thread.md) · Preview · `0.1.1.18259`
 - **2026-12-22** · [Coach or listener? Dot plays the role](releases/crm-2026-12-22-dot-roles-for-every-need.md) · Preview · `0.1.1.18485`

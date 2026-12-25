@@ -7,10 +7,11 @@
 
 ## 預覽版更新
 
-![客户連發 5 段語音，Mars 一次聽完](assets/crm-voice-notes-in-one-go.zh-TW.webp)
+![打開網頁就開口，Mars 當場幫你出主意](assets/crm-mars-live-in-the-browser.zh-TW.webp)
 
 *示意圖，使用虛構演示資料。*
 
+- **2026-12-25** · [打開網頁就開口，Mars 當場幫你出主意](releases/crm-2026-12-25-mars-live-in-the-browser.zh-HK.md) · 預覽 · `0.1.1.19308`
 - **2026-12-24** · [客户連發 5 段語音，Mars 一次聽完](releases/crm-2026-12-24-voice-notes-in-one-go.zh-HK.md) · 預覽 · `0.1.1.18964`
 - **2026-12-23** · [換個新對話，剛才聊的 Mars 還接得上](releases/crm-2026-12-23-new-chat-keeps-the-thread.zh-HK.md) · 預覽 · `0.1.1.18259`
 - **2026-12-22** · [關係顧問、復盤教練，Dot 一人分飾多角](releases/crm-2026-12-22-dot-roles-for-every-need.zh-HK.md) · 預覽 · `0.1.1.18485`

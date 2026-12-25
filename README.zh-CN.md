@@ -7,10 +7,11 @@
 
 ## 预览版更新
 
-![客户连发 5 段语音，Mars 一次听完](assets/crm-voice-notes-in-one-go.webp)
+![打开网页就开口，Mars 当场帮你出主意](assets/crm-mars-live-in-the-browser.webp)
 
 *示意图，使用虚构演示数据。*
 
+- **2026-12-25** · [打开网页就开口，Mars 当场帮你出主意](releases/crm-2026-12-25-mars-live-in-the-browser.zh-CN.md) · 预览 · `0.1.1.19308`
 - **2026-12-24** · [客户连发 5 段语音，Mars 一次听完](releases/crm-2026-12-24-voice-notes-in-one-go.zh-CN.md) · 预览 · `0.1.1.18964`
 - **2026-12-23** · [换个新对话，刚才聊的 Mars 还接得上](releases/crm-2026-12-23-new-chat-keeps-the-thread.zh-CN.md) · 预览 · `0.1.1.18259`
 - **2026-12-22** · [关系顾问、复盘教练，Dot 一人分饰多角](releases/crm-2026-12-22-dot-roles-for-every-need.zh-CN.md) · 预览 · `0.1.1.18485`

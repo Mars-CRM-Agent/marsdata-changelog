@@ -7,6 +7,16 @@
 
 ## 预览版更新
 
+### [打开网页就开口，Mars 当场帮你出主意](releases/crm-2026-12-25-mars-live-in-the-browser.zh-CN.md)
+
+**预览** · 2026-12-25 · `0.1.1.19308`
+
+Mars Live 实时语音上线网页版：浏览器打开 marsdata.ai 就能和 Mars 直接说话，还能打开摄像头给它看。
+
+![打开网页就开口，Mars 当场帮你出主意](assets/crm-mars-live-in-the-browser.webp)
+
+*示意图，使用虚构演示数据。*
+
 ### [客户连发 5 段语音，Mars 一次听完](releases/crm-2026-12-24-voice-notes-in-one-go.zh-CN.md)
 
 **预览** · 2026-12-24 · `0.1.1.18964`

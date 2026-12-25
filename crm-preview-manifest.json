@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "preview",
   "origin": "https://marsdata.ai",
-  "updates": 110,
+  "updates": 111,
   "paths": [
     "CHANGELOG.md",
     "CHANGELOG.zh-CN.md",
@@ -245,6 +245,12 @@
     "assets/crm-mars-in-japanese-korean-thai.phone.zh-TW.webp",
     "assets/crm-mars-in-japanese-korean-thai.webp",
     "assets/crm-mars-in-japanese-korean-thai.zh-TW.webp",
+    "assets/crm-mars-live-in-the-browser.en.webp",
+    "assets/crm-mars-live-in-the-browser.phone.en.webp",
+    "assets/crm-mars-live-in-the-browser.phone.webp",
+    "assets/crm-mars-live-in-the-browser.phone.zh-TW.webp",
+    "assets/crm-mars-live-in-the-browser.webp",
+    "assets/crm-mars-live-in-the-browser.zh-TW.webp",
     "assets/crm-mars-makes-decks-and-documents.en.webp",
     "assets/crm-mars-makes-decks-and-documents.phone.en.webp",
     "assets/crm-mars-makes-decks-and-documents.phone.webp",
@@ -812,6 +818,9 @@
     "releases/crm-2026-12-23-new-chat-keeps-the-thread.zh-HK.md",
     "releases/crm-2026-12-24-voice-notes-in-one-go.md",
     "releases/crm-2026-12-24-voice-notes-in-one-go.zh-CN.md",
-    "releases/crm-2026-12-24-voice-notes-in-one-go.zh-HK.md"
+    "releases/crm-2026-12-24-voice-notes-in-one-go.zh-HK.md",
+    "releases/crm-2026-12-25-mars-live-in-the-browser.md",
+    "releases/crm-2026-12-25-mars-live-in-the-browser.zh-CN.md",
+    "releases/crm-2026-12-25-mars-live-in-the-browser.zh-HK.md"
   ]
 }

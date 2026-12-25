@@ -7,6 +7,16 @@
 
 ## Preview updates
 
+### [Think out loud, and Mars talks back](releases/crm-2026-12-25-mars-live-in-the-browser.md)
+
+**Preview** · 2026-12-25 · `0.1.1.19308`
+
+Mars Live brings real-time voice to the web: open marsdata.ai in your browser, talk with Mars out loud, and turn on the camera to show it what you mean.
+
+![Think out loud, and Mars talks back](assets/crm-mars-live-in-the-browser.en.webp)
+
+*Illustration using fictional demo data.*
+
 ### [A burst of voice notes, one clear reply](releases/crm-2026-12-24-voice-notes-in-one-go.md)
 
 **Preview** · 2026-12-24 · `0.1.1.18964`

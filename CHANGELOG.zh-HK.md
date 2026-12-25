@@ -7,6 +7,16 @@
 
 ## 預覽版更新
 
+### [打開網頁就開口，Mars 當場幫你出主意](releases/crm-2026-12-25-mars-live-in-the-browser.zh-HK.md)
+
+**預覽** · 2026-12-25 · `0.1.1.19308`
+
+Mars Live 實時語音上線網頁版：瀏覽器打開 marsdata.ai 就能和 Mars 直接説話，還能打開攝像頭給它看。
+
+![打開網頁就開口，Mars 當場幫你出主意](assets/crm-mars-live-in-the-browser.zh-TW.webp)
+
+*示意圖，使用虛構演示資料。*
+
 ### [客户連發 5 段語音，Mars 一次聽完](releases/crm-2026-12-24-voice-notes-in-one-go.zh-HK.md)
 
 **預覽** · 2026-12-24 · `0.1.1.18964`
